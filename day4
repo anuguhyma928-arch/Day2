@@ -1,0 +1,36 @@
+#program 1
+names=["ram","raj","rose","jack","pavi"]
+marks=[45,23,47,58,94,67]
+pos=1
+for i in range(5):
+    if marks[i]<80:
+        print("{}.{} has pass {}% - s grade".format(pos,names[i],marks[i]))
+    pos=pos+1
+    if marks[i]<40:
+        print("{}.{} has fail {}%".format(pos,names[i],marks[i]))
+
+
+#program 2
+names=["ram","raj","rose","jack","pavi"]
+marks=[[30,40,50],[66,77,55],[33,78,90],[87,97,57],[47,88,44]]
+for i in range(5):
+    p=sum(marks[i])//3
+    if p>80:
+        g="s"
+    elif p<40:
+        g="f"
+    elif p>40 and p<60:
+        g="b"
+    else:
+        g="a"
+    print("{}.Mr/Ms {} has scored {}% - {} grade".format(i+1,names[i].title(),p,g))
+
+#program 3
+names=["ram","raj","rose","jack","pavi"]
+age=[34,21,67,37,12]
+res=list(zip(age,names))
+res1=sorted(res)
+pos=1
+for i in res1:
+    print("rank {}: {} age is {} yrs old".format(pos,i[1],i))
+    pos=pos+1
